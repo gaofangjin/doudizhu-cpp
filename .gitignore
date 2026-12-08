@@ -1,0 +1,40 @@
+# ---- 构建产物（不要提交编译垃圾）----
+out/
+build/
+cmake-build-*/
+.vs/
+*.exe
+*.dll
+*.lib
+*.pdb
+*.ilk
+*.obj
+*.o
+*.exp
+
+# ---- CMake 生成文件（若在源码树内构建）----
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# ---- IDE / 编辑器 ----
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+*.opendb
+*.VC.db
+
+# ---- Visual Studio 模板遗留的 Hello CMake 空壳工程（不参与构建）----
+Dou dizhu/
+
+# ---- 系统垃圾 ----
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ---- 本地临时文件 ----
+*.log
